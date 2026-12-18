@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Lunar Widgets Showcase Demo</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #07090e;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        padding: 40px 20px;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        display: grid;
+        gap: 32px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.75rem;
+      }
+      p.sub {
+        margin: 8px 0 0;
+        color: #94a3b8;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 24px;
+        align-items: start;
+      }
+      a { color: #38bdf8; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>Lumina Lunar Moon &amp; Live Sky Widgets</h1>
+        <p class="sub">Zero-tracking HTML &amp; JS drop-ins powered by <a href="https://luminalunar.com/widget/" target="_blank" rel="noopener">luminalunar.com/widget</a>.</p>
+      </header>
+
+      <section>
+        <h2>1. Live Astronomical Sky Report Widget</h2>
+        <div class="lumina-sky-report-widget"
+             data-theme="dark"
+             data-location="Aoraki Mackenzie"
+             data-slug="aoraki-mackenzie"
+             data-lat="-43.98"
+             data-lon="170.46">
+          <a href="https://luminalunar.com/stargazing/aoraki-mackenzie/" target="_blank" rel="noopener">
+            Aoraki Mackenzie Stargazing &amp; Live Sky Report by Lumina Lunar
+          </a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div>
+          <h2>2. Standard Dark Moon Card</h2>
+          <div class="lumina-moon-widget" data-theme="dark" data-layout="standard">
+            <a href="https://luminalunar.com/" target="_blank" rel="noopener">Real-Time Moon Phase by Lumina Lunar</a>
+          </div>
+        </div>
+        <div>
+          <h2>3. Red Night-Vision Card</h2>
+          <div class="lumina-moon-widget" data-theme="night" data-layout="compact">
+            <a href="https://luminalunar.com/" target="_blank" rel="noopener">Night-Vision Moon Phase by Lumina Lunar</a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Horizontal Glass Strip</h2>
+        <div class="lumina-moon-widget" data-theme="glass" data-layout="horizontal">
+          <a href="https://luminalunar.com/" target="_blank" rel="noopener">Horizontal Moon Phase Widget by Lumina Lunar</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://luminalunar.com/assets/widget.js" async></script>
+  </body>
+</html>
