@@ -1,10 +1,17 @@
 # Lumina Lunar Moon Phase & Live Sky Widgets
 
+![Zero Trackers](https://img.shields.io/badge/Tracking-Zero_Cookies_%26_Ads-10b981?style=flat-square)
+![Global Hubs](https://img.shields.io/badge/Dark_Sky_Hubs-276_Locations-38bdf8?style=flat-square)
+![Themes](https://img.shields.io/badge/Themes-dark_%7C_glass_%7C_night_%7C_light-6366f1?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v1.0.0-0ea5e9?style=flat-square)
+
 Two lightweight (`~11KB` gzipped), privacy-first astronomy widgets powered by deterministic lunar ephemeris, NASA LRO orthographic surface rendering, and live Open-Meteo cloud telemetry. Zero cookies, zero ad trackers, and automatic Northern/Southern Hemisphere sky tilt.
 
 - **Interactive Builder (276 Cities & Dark-Sky Reserves):** https://luminalunar.com/widget/
 - **Direct Iframe Endpoint (`/embed/`):** https://luminalunar.com/embed/
 - **Full 3D Moon Visualizer:** https://luminalunar.com/
+
+![Lumina Lunar Widget Live Preview](widget-preview.png)
 
 ---
 
@@ -93,5 +100,8 @@ Open [`examples/demo.html`](examples/demo.html) in any browser to preview all wi
 - Live Open-Meteo hourly cloud cover, temperature, precipitation probability, and seeing verdict in `sky-report`
 - Strictly validated attributes, strict CSP framing headers on `/embed/`, zero cookies, and zero ad trackers
 
-## License
-MIT (Embed snippets & examples). Live ephemeris, NASA lunar rendering, and dark-sky hub telemetry powered by [Lumina Lunar](https://luminalunar.com/).
+## Usage, Attribution & License
+- **Code Snippets & Examples (`MIT`):** All integration HTML/CSS snippets in this repository and `examples/demo.html` are free to copy, adapt, and deploy on personal, educational, Notion/Obsidian, and commercial websites.
+- **Hosted Widget Engine & Attribution (`luminalunar.com`):** The free hosted scripts and embed endpoints (`https://luminalunar.com/assets/widget.js`, `https://luminalunar.com/embed/`) include a compact footer credit linking back to `luminalunar.com`. Free usage requires keeping that attribution link visible and intact (do not strip the credit or mirror/re-host `widget.js` or `/embed/` assets elsewhere).
+
+Live ephemeris, NASA lunar rendering, and dark-sky hub telemetry powered by [Lumina Lunar](https://luminalunar.com/).
